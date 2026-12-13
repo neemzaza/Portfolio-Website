@@ -1,0 +1,3 @@
+My role is **AI-assisted Developer**. I designed all by myself with Figma for making mockup, user flow and make it responsive for desktop, tablet and mobile device that you can see on my [figma file](https://www.figma.com/design/xCA09URQYwEbRla6j5NjvA/Sarut-Portfolio-Website-Main?m=auto&t=LEUk7sVrPhG24yoJ-1) here.
+
+Also, I develop this project into Next.js website by using AI Agent like Antigravity for coding. I was planning and directing AI for my project and making minor adjustment for some bugs, design by hand.

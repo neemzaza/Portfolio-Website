@@ -1,0 +1,1 @@
+My role is **solo developer**. I made and design game idea,  soundtrack, sound effect, pixel-art asset, light design and coding with C#.

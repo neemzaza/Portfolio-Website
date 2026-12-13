@@ -1,0 +1,1 @@
+My role is **solo developer**. I crafted idea, learn new programming language Swift. During that time, I don't have any apple laptop or computer. So I use my iPad on Swift Playground App for planning, developing and character design.

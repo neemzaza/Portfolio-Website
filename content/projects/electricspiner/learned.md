@@ -1,0 +1,3 @@
+- Game design mechanic that I need to apply with Game Jam's theme.
+- OOP concept
+- Developing game under the pressure of limited time, That teach me how can I manage each development such as making soundtrack, coding or assets drawing.

@@ -1,0 +1,2 @@
+- Code and app state organization for larger project.
+- New library, more complex algorithm for apply in this project.

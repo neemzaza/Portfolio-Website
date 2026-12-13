@@ -1,0 +1,60 @@
+{
+  "allData": [
+    {
+      "id": "hearpiano",
+      "catalog": "Mobile App Project",
+      "name": "HearPiano",
+      "year": 2025,
+      "short_description": "Swift Student Challenge 2025 Winner. About Music Education app.",
+      "tech_stack": ["SwiftUI", "Swift"],
+      "github_link": "https://github.com/neemzaza/hearpiano",
+      "image_file_name": ["cover.png","startpage.png","image2.png","image3.png","image4.png","image5.png","image6.png"],
+      "details": {
+        "demo_link": "https://youtu.be/FmlY2RXxe14?si=DbKHW0aPN56ntJX8",
+        "demo_btn_label": "Watch Demo"
+      }
+    },
+    {
+      "id": "classicalcmd",
+      "catalog": "Mobile App Project",
+      "name": "ClassicalCmd",
+      "year": 2026,
+      "short_description": "About Linux Basic Command Interactive Learning, with western music history representation.",
+      "tech_stack": ["SwiftUI", "Swift"],
+      "github_link": "https://github.com/neemzaza/classicalcmd",
+      "image_file_name": ["cover.png","image1.png","image2.png","image3.png","image4.png","image5.png","image6.png","image7.png"],
+      "details": {
+        "demo_link": "https://youtu.be/KZgiJFzOc8g?si=elPMhQTo7SrfT-Zm",
+        "demo_btn_label": "Watch Demo"
+      }
+    },
+    {
+      "id": "electricspiner",
+      "catalog": "Game Project",
+      "name": "Mr Electrician need to repair",
+      "year": 2026,
+      "short_description": "You're \"Mr. electrician\", Spin your wrench for increasing damage for eliminate \"Brute electrician\" and solving electrical problem!",
+      "tech_stack": ["Unity", "C#"],
+      "github_link": "https://github.com/neemzaza/electricspiner",
+      "image_file_name": ["cover.png","image1.png","image2.png"],
+      "details": {
+        "demo_link": "https://neemzaza.itch.io/electrician-need-to-repair",
+        "demo_btn_label": "Play in browser"
+      }
+    },
+    {
+      "id": "portfolioweb",
+      "catalog": "Front End Project",
+      "name": "Sarut's Portfolio Website",
+      "year": 2026,
+      "short_description": "This portfolio website! Collect all of my selected project.",
+      "tech_stack": ["Next.JS", "Tailwind CSS", "Typescript", "Figma"],
+      "github_link": "https://github.com/neemzaza/Portfolio-Website",
+      "image_file_name": ["cover.png","image1.png","image2.png"],
+      "details": {
+        "demo_link": "https://www.figma.com/design/xCA09URQYwEbRla6j5NjvA/Sarut-Portfolio-Website-Main?m=auto&t=LEUk7sVrPhG24yoJ-1",
+        "demo_btn_label": "View in Figma"
+      }
+    }
+  ]
+}

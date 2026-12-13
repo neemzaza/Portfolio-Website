@@ -1,0 +1,22 @@
+[
+  {
+    "bootstrap_icon_name": "bi-envelope",
+    "tooltip_name": "Mail to Sarut",
+    "link": "mailto:sarutardnarong@gmail.com"
+  },
+  {
+    "bootstrap_icon_name": "bi-github",
+    "tooltip_name": "GitHub: neemzaza",
+    "link": "https://github.com/neemzaza"
+  },
+  {
+    "bootstrap_icon_name": "bi-line",
+    "tooltip_name": "Line: sarutungang",
+    "link": "https://line.me/ti/p/Gt0XePB96_"
+  },
+  {
+    "bootstrap_icon_name": "bi-linkedin",
+    "tooltip_name": "Linkedin: Sarut Ardnarong",
+    "link": "https://www.linkedin.com/in/sarut-ardnarong-984937363"
+  }
+]

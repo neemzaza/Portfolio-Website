@@ -1,26 +1,205 @@
 @import "tailwindcss";
+@plugin "@tailwindcss/typography";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: dark;
+  --background: #191919;
+  --foreground: #eaeaea;
 }
 
 @theme inline {
+  /* Core surfaces & text (Figma variables) */
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-bg-secondary: #2c2c2c;
+  --color-text-primary: #eaeaea;
+  --color-text-primary-black: #000000;
+  --color-text-secondary: #b2b2b2;
+  --color-text-secondary-black: #373737;
+
+  /* Component tokens */
+  --color-tag-bg: #353535;
+  --color-tag-border: #444444;
+  --color-piano-white: #d9d9d9;
+  --color-piano-white-wood: #d7ba89;
+  --color-piano-black: #151515;
+  --color-piano-black-wood: #232323;
+  --color-btn-secondary: #808080;
+  --color-btn-secondary-bg: #2d2d2d;
+  --color-btn-secondary-shadow: #141414;
+
+  /* Brand palette */
+  --color-secondary: #028090;
+  --color-third: #00a896;
+  --color-accent: #f0f3bd;
+
+  /* Primary blue scale (50 - 950) */
+  --color-primary-50: #f0faff;
+  --color-primary-100: #dff4ff;
+  --color-primary-200: #b9eafe;
+  --color-primary-300: #7bdcfe;
+  --color-primary-400: #35cafb;
+  --color-primary-500: #0ab4ed;
+  --color-primary-600: #0092ca;
+  --color-primary-700: #0074a4;
+  --color-primary-800: #05668d;
+  --color-primary-900: #0a5070;
+  --color-primary-950: #07334a;
+
+  /* Radii */
+  --radius-circle: 999px;
+  --radius-card: 48px;
+  --radius-tag: 16px;
+  --radius-piano: 8px;
+  --radius-navlink: 4px;
+
+  /* Font families */
+  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+  --font-sans: var(--font-jetbrains-mono), ui-monospace, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Optional alias so `color-primary-900` works alongside standard `text-primary-900` / `bg-primary-900` / `border-primary-900` */
+@utility color-* {
+  color: --value(--color-*);
+}
+
+/* background grid */
+@utility bg-grid {
+  background-size: 4rem 4rem;
+  background-image:
+    linear-gradient(
+      to right,
+      color-mix(in srgb, var(--color-text-primary) 2%, transparent) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      color-mix(in srgb, var(--color-text-primary) 4%, transparent) 1px,
+      transparent 1px
+    );
+}
+
+/* Figma named text styles (Auto line-height in Figma = intrinsic `normal`) */
+@utility text-h1 {
+  font-family: var(--font-serif);
+  font-size: 4rem; /* 64px */
+  font-weight: 900;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: 0;
+}
+
+@utility text-h1-sm {
+  font-family: var(--font-serif);
+  font-size: 3rem; /* 48px */
+  font-weight: 900;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: 0;
+}
+
+@utility text-title-1 {
+  font-family: var(--font-serif);
+  font-size: 3rem; /* 48px */
+  font-weight: 800;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: 0;
+}
+
+@utility text-title-2 {
+  font-family: var(--font-mono);
+  font-size: 1.5rem; /* 24px */
+  font-weight: 500;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: 0;
+}
+
+@utility text-nav {
+  font-family: var(--font-mono);
+  font-size: 1.25rem; /* 20px */
+  font-weight: 400;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: 0;
+}
+
+@utility text-section-title {
+  font-family: var(--font-serif);
+  font-size: 1.125rem; /* 18px */
+  font-weight: 300;
+  font-style: italic;
+  line-height: normal;
+  letter-spacing: 0;
+}
+
+@utility text-h2 {
+  font-family: var(--font-mono);
+  font-size: 2rem; /* 32px */
+  font-weight: 500;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: 0;
+}
+
+@utility text-piano-menu {
+  font-family: var(--font-mono);
+  font-size: 1.5rem; /* 24px */
+  font-weight: 500;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: 0;
+}
+
+@utility text-button {
+  font-family: var(--font-mono);
+  font-size: 2.25rem; /* 36px */
+  font-weight: 300;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: 0;
+}
+
+@utility text-label {
+  font-family: var(--font-mono);
+  font-size: 1rem; /* 16px */
+  font-weight: 300;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: 0;
+}
+
+@utility text-nav-back {
+  font-family: var(--font-mono);
+  font-size: 1rem; /* 16px */
+  font-weight: 200;
+  font-style: normal;
+  line-height: normal;
+  letter-spacing: 0;
+}
+
+@utility text-italic-small {
+  font-family: var(--font-mono);
+  font-size: 1rem; /* 16px */
+  font-weight: 300;
+  font-style: italic;
+  line-height: normal;
+  letter-spacing: 0;
+}
+
+@utility text-paragraph {
+  font-family: var(--font-mono);
+  font-size: 1.25rem; /* 20px */
+  font-weight: 400;
+  font-style: normal;
+  line-height: 2rem; /* 32px */
+  letter-spacing: 0;
 }
 
 body {
-  background: var(--background);
+  /* background-color: var(--background); */
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-mono);
 }

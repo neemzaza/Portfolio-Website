@@ -1,0 +1,3 @@
+- Using AI Agent for coding.
+- Practice my UI design skill through Figma.
+- Brush-up my web development knowledge.

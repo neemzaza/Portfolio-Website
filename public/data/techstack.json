@@ -1,0 +1,28 @@
+{
+  "allData": [
+    {
+      "catalog": "Languages",
+      "members": ["Swift", "C#", "Typescript", "C++"]
+    },
+    {
+      "catalog": "Mobile App (iOS)",
+      "members": ["SwiftUI", "Xcode"]
+    },
+    {
+      "catalog": "Game",
+      "members": ["Unity"]
+    },
+    {
+      "catalog": "Front End",
+      "members": ["Next.JS", "Tailwind CSS", "React"]
+    },
+    {
+      "catalog": "Design",
+      "members": ["Figma"]
+    },
+    {
+      "catalog": "Tools",
+      "members": ["Antigravity", "Linux"]
+    }
+  ]
+}

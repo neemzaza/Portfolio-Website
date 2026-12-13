@@ -1,0 +1,1 @@
+My role is **solo developer**. I apply knowledge from 1 year ago [previous swift project](?project=hearpiano) for better code architecture, better planning, learning more concept for better code organization such as @Observable, SpriteKit. Also I apply knowledge from algorithm learning for using organize visual file system in there.
