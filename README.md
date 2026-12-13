@@ -9,7 +9,7 @@ This is my portfolio website that collecting all my selected projects into there
   
 ---
 
-![image](https://sarutardnarong.vercel.app/public/images/projects/portfolioweb/cover.png)
+![cover image](https://sarutardnarong.vercel.app/images/projects/portfolioweb/cover.png)
 Visit website here [https://sarutardnarong.vercel.app/](https://sarutardnarong.vercel.app/)
 
 ---
